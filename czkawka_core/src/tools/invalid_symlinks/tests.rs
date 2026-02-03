@@ -1,4 +1,5 @@
 use std::fs;
+#[cfg(target_family = "unix")]
 use std::os::unix;
 use std::sync::Arc;
 use std::sync::atomic::AtomicBool;
